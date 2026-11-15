@@ -32,6 +32,8 @@
 
 ## Propuesta de precios por zona (encargo 9-nov-2026, Fidel)
 - [x] Plantillas de costeo: registro de 10–15 servicios desde Oakland, recorridos compartidos, costo del camión (sin activar tarifas).
+- [x] Comparar las dos yardas de Oakland (845 92nd Ave y 1020 46th Ave) por zona con rutas por carretera; yarda principal y alternativa propuestas (v3, 15-nov-2026).
+- [ ] Confirmar disponibilidad diaria (camiones, choferes, cajas) por yarda — espera a Fidel/operaciones.
 - [ ] Llenar costos y servicios reales — espera costos confirmados de camión, vertedero, puentes, gastos generales y margen objetivo de Fidel.
 - [ ] Proponer precio por zona y comparar márgenes — después de lo anterior; zonas siguen provisionales.
 - [ ] Decidir "entrega incluida" frente al recargo por distancia — falta saber cómo se armó la lista META 2026.
