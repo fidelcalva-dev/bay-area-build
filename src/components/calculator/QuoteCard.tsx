@@ -1,3 +1,4 @@
+import { TERMS_EXTRA_DAY_RATE } from '@/lib/pricing/rentalPolicy';
 // Card 2: "Recommended Customer Quote" result card
 
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
@@ -90,7 +91,7 @@ export function QuoteCard({ result, userRole, onSave, onCreateQuote, onCreateOrd
           </div>
           <div className="flex justify-between">
             <span className="text-muted-foreground">Extra Day</span>
-            <span className="font-medium">$35/day</span>
+            <span className="font-medium">${TERMS_EXTRA_DAY_RATE}/day</span>
           </div>
         </div>
 

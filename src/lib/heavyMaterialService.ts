@@ -1,3 +1,4 @@
+import { TERMS_EXTRA_DAY_RATE } from '@/lib/pricing/rentalPolicy';
 // Heavy Material Weight & Fill-Line Enforcement Service
 // Phase 2: Weight Estimation Engine
 
@@ -57,7 +58,7 @@ export interface HeavyQuoteData {
 export const HEAVY_SIZES = [5, 8, 10] as const;
 export const MAX_WEIGHT_TONS = 10;
 export const EXTRA_TON_RATE = 165; // $165/ton
-export const OVERDUE_DAILY_RATE = 35; // $35/day
+export const OVERDUE_DAILY_RATE = TERMS_EXTRA_DAY_RATE; // CAL 012: shared rental-day policy
 
 // Included tons by size for debris reclassification
 export const DEBRIS_INCLUDED_TONS: Record<number, number> = {

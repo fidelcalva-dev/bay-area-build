@@ -1,3 +1,4 @@
+import { TERMS_EXTRA_DAY_RATE } from '@/lib/pricing/rentalPolicy';
 /**
  * Unified Configuration Service
  * Provides canonical access to all config_settings with fallback support for legacy keys
@@ -42,7 +43,7 @@ export const CANONICAL_CONFIG = {
   // Overdue
   'overdue.enabled': { category: 'overdue', key: 'enabled', default: true },
   'overdue.included_days_default': { category: 'overdue', key: 'included_days_default', default: 7 },
-  'overdue.daily_rate': { category: 'overdue', key: 'daily_rate', default: 35 },
+  'overdue.daily_rate': { category: 'overdue', key: 'daily_rate', default: TERMS_EXTRA_DAY_RATE },
   'overdue.warning_days': { category: 'overdue', key: 'warning_days', default: 1 },
   'overdue.escalation_days': { category: 'overdue', key: 'escalation_days', default: 3 },
   'overdue.auto_bill_enabled': { category: 'overdue', key: 'auto_bill_enabled', default: true },

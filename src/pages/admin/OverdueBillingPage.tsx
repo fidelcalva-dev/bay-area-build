@@ -1,3 +1,4 @@
+import { TERMS_EXTRA_DAY_RATE } from '@/lib/pricing/rentalPolicy';
 import { useState, useEffect } from 'react';
 import { supabase } from '@/integrations/supabase/client';
 import { useToast } from '@/hooks/use-toast';
@@ -40,7 +41,7 @@ interface Config {
 export default function OverdueBillingPage() {
   const { toast } = useToast();
   const [overdueAssets, setOverdueAssets] = useState<OverdueAsset[]>([]);
-  const [config, setConfig] = useState<Config>({ daily_rate: 35, escalation_days: 3, max_auto_bill: 250, messaging_mode: 'DRY_RUN' });
+  const [config, setConfig] = useState<Config>({ daily_rate: TERMS_EXTRA_DAY_RATE, escalation_days: 3, max_auto_bill: 250, messaging_mode: 'DRY_RUN' });
   const [isLoading, setIsLoading] = useState(true);
   const [isRunning, setIsRunning] = useState(false);
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -81,7 +82,7 @@ export default function OverdueBillingPage() {
           configMap.set(fullKey, value);
         }
         setConfig({
-          daily_rate: Number(configMap.get('overdue.daily_rate')) || 35,
+          daily_rate: Number(configMap.get('overdue.daily_rate')) || TERMS_EXTRA_DAY_RATE,
           escalation_days: Number(configMap.get('overdue.escalation_days')) || 3,
           max_auto_bill: Number(configMap.get('overdue.auto_bill_max')) || 250,
           messaging_mode: String(configMap.get('messaging.mode') || 'DRY_RUN'),

@@ -29,7 +29,7 @@ export interface OfficialPriceInput {
   sizeYd: number;
   material: string; // GENERAL | CLEAN_SOIL | CLEAN_CONCRETE | MIXED ...
   rentalDays?: number;
-  /** Confirmed extra-day rate in cents. Pending owner confirmation ($15 vs $35 in code today). */
+  /** Extra-day rate in cents. Take it from the shared rental-day policy (src/lib/pricing/rentalPolicy.ts). */
   extraDayRateCents?: number | null;
 }
 

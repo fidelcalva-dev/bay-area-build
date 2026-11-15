@@ -1,3 +1,4 @@
+import { TERMS_EXTRA_DAY_RATE } from '@/lib/pricing/rentalPolicy';
 import { useState, useEffect } from 'react';
 import { 
   CheckCircle2, AlertTriangle, XCircle, RefreshCw, 
@@ -382,7 +383,7 @@ export default function ConfigHealthPage() {
             <div className="p-3 bg-muted rounded-lg">
               <h4 className="font-semibold mb-2">Overdue Billing</h4>
               <ul className="space-y-1 text-muted-foreground">
-                <li>Daily Rate: $35</li>
+                <li>Daily Rate: ${TERMS_EXTRA_DAY_RATE}</li>
                 <li>Included Days: 7</li>
                 <li>Auto-bill Max: $250</li>
                 <li>Escalation: 3 days</li>

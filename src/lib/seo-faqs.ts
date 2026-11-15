@@ -1,3 +1,4 @@
+import { TERMS_EXTRA_DAY_RATE } from '@/lib/pricing/rentalPolicy';
 // SEO FAQ Pools — Curated, unique FAQ sets per page type
 // Each pool contains 12+ questions to allow unique 8-FAQ selections per city
 
@@ -20,7 +21,7 @@ export const CITY_CORE_FAQ_POOL: SeoFaq[] = [
   { id: 'cc5', category: 'materials', question: 'What materials can I put in a dumpster in {city}?', answer: 'Accepted: construction debris, concrete, dirt, rock, wood, drywall, roofing, yard waste, furniture, and general household junk. Prohibited: hazardous waste, paint, chemicals, batteries, and electronics.' },
   { id: 'cc6', category: 'pricing', question: 'Is there a weight limit on dumpsters in {city}?', answer: 'General debris dumpsters include base tonnage by size (e.g., 2 tons for a 20-yard). Overage is billed at $165/ton based on scale ticket. Heavy material dumpsters (5-10 yard) are flat-fee — no weight overage charges.' },
   { id: 'cc7', category: 'scheduling', question: 'Can I get weekend dumpster delivery in {city}?', answer: 'Weekend delivery may be available by special request. Standard deliveries are Monday-Friday with morning, midday, and afternoon windows. Contact us to check weekend availability for your {city} address.' },
-  { id: 'cc8', category: 'general', question: 'How long can I keep the dumpster?', answer: 'Standard rental is 7 days. Extensions are available at $35/day. For longer projects, just call to extend before your rental period ends.' },
+  { id: 'cc8', category: 'general', question: 'How long can I keep the dumpster?', answer: `Standard rental is 7 days. Extensions are available at $${TERMS_EXTRA_DAY_RATE}/day. For longer projects, just call to extend before your rental period ends.` },
   { id: 'cc9', category: 'general', question: 'What happens if I overfill the dumpster?', answer: 'Materials must not extend above the top of the dumpster walls. Overfilled dumpsters cannot be legally transported and may require excess removal before pickup, causing delays.' },
   { id: 'cc10', category: 'pricing', question: 'Do you charge delivery and pickup fees?', answer: 'Delivery and pickup are included in the rental price. The only additional charges are weight overage (general debris only), extra rental days, or special item fees (mattress, freon appliance).' },
   { id: 'cc11', category: 'scheduling', question: 'How do I schedule a dumpster pickup in {city}?', answer: 'Call, text, or use our online form to request pickup. We typically pick up within 1-3 business days. For urgent pickups, call us directly at (510) 680-2150.' },

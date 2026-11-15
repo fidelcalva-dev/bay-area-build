@@ -1,3 +1,4 @@
+import { QUOTE_EXTRA_DAY_RATE } from '@/lib/pricing/rentalPolicy';
 import { useState, useEffect, useRef } from "react";
 import { useParams, useNavigate } from "react-router-dom";
 import {
@@ -230,7 +231,7 @@ function PricingBreakdown({ quote }: { quote: any }) {
             Includes delivery, pickup, standard rental, and the pricing rules shown for your selected material.
           </p>
           <p className="text-xs text-muted-foreground">
-            Overage: $65/ton beyond included weight · Extra days: $15/day
+            Overage: $65/ton beyond included weight · Extra days: ${QUOTE_EXTRA_DAY_RATE}/day
           </p>
           {quote.is_heavy_material && (
             <p className="text-xs text-amber-600 dark:text-amber-400 font-medium">

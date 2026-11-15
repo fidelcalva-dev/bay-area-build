@@ -1,3 +1,4 @@
+import { TERMS_EXTRA_DAY_RATE } from '@/lib/pricing/rentalPolicy';
 // Master Extras Library Panel for Internal Calculator
 
 import { useState, useMemo } from 'react';
@@ -32,7 +33,7 @@ const CATEGORIES = [
 
 // Staff-only notes for known extras
 const STAFF_NOTES: Record<string, string> = {
-  EXTRA_DAY: 'Standard $35/day. Apply when rental extends beyond included period.',
+  EXTRA_DAY: `Standard $${TERMS_EXTRA_DAY_RATE}/day. Apply when rental extends beyond included period.`,
   RUSH_FEE: 'Use for same-day requests received after noon cutoff.',
   LIVE_LOAD: 'Driver waits on site. 30 min included, then $180/hr in 15-min increments.',
   PLYWOOD: 'Required for asphalt driveways or freshly paved surfaces.',

@@ -1,3 +1,4 @@
+import { TERMS_EXTRA_DAY_RATE } from '@/lib/pricing/rentalPolicy';
 // Shared Data - Single Source of Truth
 // This file re-exports canonical pricing from src/config/pricingConfig.ts
 // and contains additional operational data (FAQs, CTA links, etc.)
@@ -168,8 +169,8 @@ export const MASTER_FAQS: FAQItem[] = [
   {
     question: 'Can I keep the dumpster longer than 7 days?',
     questionEs: '¿Puedo quedarme el contenedor más de 7 días?',
-    answer: 'Yes! The standard rental is 7 days, but you can extend as needed. Extra days are $35 per day. Just let us know before your rental period ends.',
-    answerEs: '¡Sí! El alquiler estándar es de 7 días, pero puede extenderlo según sea necesario. Los días adicionales cuestan $35 por día.',
+    answer: `Yes! The standard rental is 7 days, but you can extend as needed. Extra days are $${TERMS_EXTRA_DAY_RATE} per day. Just let us know before your rental period ends.`,
+    answerEs: `¡Sí! El alquiler estándar es de 7 días, pero puede extenderlo según sea necesario. Los días adicionales cuestan $${TERMS_EXTRA_DAY_RATE} por día.`,
     category: 'pricing',
   },
   {
@@ -296,7 +297,7 @@ export function isHeavyClassification(c: MaterialClassification): boolean {
 
 export const PRICING_POLICIES = {
   // Rental fees (v56 Page 14)
-  extraDayCost: 35,  // Updated from v56
+  extraDayCost: TERMS_EXTRA_DAY_RATE,  // CAL 012: shared rental-day policy
   tripFee: 250,  // Blocked access / dead run
   sameDayDelivery: 100,
   relocationFee: 125,

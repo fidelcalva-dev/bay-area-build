@@ -1,3 +1,4 @@
+import { TERMS_EXTRA_DAY_RATE } from '@/lib/pricing/rentalPolicy';
 // 3-Tier Pricing Selector for Internal Calculator
 
 import { useState } from 'react';
@@ -220,7 +221,7 @@ export function TierSelector({
           </div>
           <div className="flex justify-between">
             <span className="text-muted-foreground">Extra Day</span>
-            <span className="font-medium">$35/day</span>
+            <span className="font-medium">${TERMS_EXTRA_DAY_RATE}/day</span>
           </div>
         </div>
 

@@ -1,3 +1,4 @@
+import { TERMS_EXTRA_DAY_RATE } from '@/lib/pricing/rentalPolicy';
 import jsPDF from 'jspdf';
 import autoTable from 'jspdf-autotable';
 
@@ -83,7 +84,7 @@ export function downloadPriceListPdf() {
   const notes = [
     'CS = Clean Soil  |  CC = Clean Concrete  |  Mix = Mixed Soil  |  GD = General Debris',
     '8yd: 1 ton included  |  10yd: 2 tons included  |  15-40yd: 4 tons included',
-    'Overage: $165/ton  |  Extra days: $35/day  |  Standard rental: 7 days',
+    `Overage: $165/ton  |  Extra days: $${TERMS_EXTRA_DAY_RATE}/day  |  Standard rental: 7 days`,
   ];
   notes.forEach((n, i) => doc.text(n, 14, finalY2 + 8 + i * 5));
 

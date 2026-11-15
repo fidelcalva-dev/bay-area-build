@@ -1,3 +1,4 @@
+import { TERMS_EXTRA_DAY_RATE } from '@/lib/pricing/rentalPolicy';
 // Auto-generated scripts for Sales/CS/Dispatch
 
 import { useState } from 'react';
@@ -25,7 +26,7 @@ I have your ${sizeLabel} dumpster quote ready for ${materialLabel}.
 
 Your total is ${priceStr}, which includes ${includedTons} ton${parseInt(includedTons) > 1 ? 's' : ''} and 7 days of rental.
 
-Any additional weight is billed at $165 per ton, and extra days are $35 each.
+Any additional weight is billed at $165 per ton, and extra days are $${TERMS_EXTRA_DAY_RATE} each.
 
 ${est.is_same_day ? 'We can get this delivered today.' : 'We can schedule delivery at your convenience.'}
 
@@ -60,7 +61,7 @@ What's included:
 
 Additional charges:
 - Extra weight: $165/ton
-- Extra days: $35/day
+- Extra days: $${TERMS_EXTRA_DAY_RATE}/day
 
 ${est.destination_address ? `Delivery Address: ${est.destination_address}` : ''}
 

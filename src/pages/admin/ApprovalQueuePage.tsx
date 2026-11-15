@@ -1,3 +1,4 @@
+import { TERMS_EXTRA_DAY_RATE } from '@/lib/pricing/rentalPolicy';
 import { useState, useEffect } from 'react';
 import { supabase } from '@/integrations/supabase/client';
 import { useToast } from '@/hooks/use-toast';
@@ -119,7 +120,7 @@ export default function ApprovalQueuePage() {
           line_type: 'overdue_rental',
           description: `Overdue rental: ${value.billable_days} day(s) @ $${value.daily_rate}/day (Approved)`,
           quantity: value.billable_days,
-          unit_price: value.daily_rate || 35,
+          unit_price: value.daily_rate || TERMS_EXTRA_DAY_RATE,
           amount: value.amount,
           metadata: {
             asset_id: value.asset_id,
@@ -410,7 +411,7 @@ export default function ApprovalQueuePage() {
                 </div>
                 <div className="flex justify-between">
                   <span className="text-muted-foreground">Rate</span>
-                  <span className="font-medium">${selectedApproval.requested_value?.daily_rate || 35}/day</span>
+                  <span className="font-medium">${selectedApproval.requested_value?.daily_rate || TERMS_EXTRA_DAY_RATE}/day</span>
                 </div>
                 <div className="flex justify-between border-t pt-2">
                   <span className="font-medium">Total Amount</span>

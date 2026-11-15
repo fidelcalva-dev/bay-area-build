@@ -1,3 +1,4 @@
+import { CURRENT_RENTAL_POLICY, extraDayChargeDollars } from '@/lib/pricing/rentalPolicy';
 // V3 Step 6 — Price Moment (with Phase A: rental day selector)
 import {
   ChevronLeft, ChevronRight, CheckCircle, Shield, Clock, Truck,
@@ -18,8 +19,8 @@ import type { PriceStepProps } from './types';
 const RENTAL_OPTIONS = [
   { days: 3, label: '1–3 Days', extraCost: 0, note: 'Short project' },
   { days: 7, label: '7 Days', extraCost: 0, note: 'Standard', popular: true },
-  { days: 10, label: '10 Days', extraCost: 45, note: '+3 extra days' },
-  { days: 14, label: '14 Days', extraCost: 105, note: '+7 extra days' },
+  { days: 10, label: '10 Days', extraCost: extraDayChargeDollars(10, CURRENT_RENTAL_POLICY, 'quote_calculator'), note: '+3 extra days' },
+  { days: 14, label: '14 Days', extraCost: extraDayChargeDollars(14, CURRENT_RENTAL_POLICY, 'quote_calculator'), note: '+7 extra days' },
 ];
 
 export function PriceStep({

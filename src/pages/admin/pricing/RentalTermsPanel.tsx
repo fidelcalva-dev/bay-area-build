@@ -1,3 +1,4 @@
+import { QUOTE_EXTRA_DAY_RATE, TERMS_EXTRA_DAY_RATE } from '@/lib/pricing/rentalPolicy';
 import { useQuery } from '@tanstack/react-query';
 import { supabase } from '@/integrations/supabase/client';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
@@ -30,7 +31,7 @@ export default function RentalTermsPanel() {
           Rental Days / Terms
         </h2>
         <p className="text-sm text-muted-foreground mt-1">
-          Standard rental periods and extra day fees. Standard = 7 days, extra day = $15/day.
+          Standard rental periods and extra day fees. Standard = 7 days, extra day = ${QUOTE_EXTRA_DAY_RATE}/day (calculator), ${TERMS_EXTRA_DAY_RATE}/day (terms).
         </p>
       </div>
 

@@ -1,3 +1,4 @@
+import { CURRENT_RENTAL_POLICY, QUOTE_EXTRA_DAY_RATE, extraDayChargeDollars } from '@/lib/pricing/rentalPolicy';
 // V3 Step 5 — Service Customization (extras, notes, dump site)
 import {
   Plus, RotateCcw, Scale, MapPin, Camera,
@@ -114,7 +115,7 @@ export function ServiceCustomizationStep({
             Rental Duration
           </p>
           <p className="text-[11px] text-muted-foreground mb-2.5">
-            Standard is 7 days. Extra days are $15/day.
+            Standard is {CURRENT_RENTAL_POLICY.includedDays} days. Extra days are ${QUOTE_EXTRA_DAY_RATE}/day.
           </p>
           <div className="grid grid-cols-4 gap-2">
             {[3, 7, 10, 14].map((d) => (
@@ -138,7 +139,7 @@ export function ServiceCustomizationStep({
             <p className="text-[10px] text-muted-foreground mt-1.5">
               {rentalDays < 7
                 ? `Short-term rental (${rentalDays} days)`
-                : `+$${(rentalDays - 7) * 15} for ${rentalDays - 7} extra days`}
+                : `+$${extraDayChargeDollars(rentalDays, CURRENT_RENTAL_POLICY, 'quote_calculator')} for ${rentalDays - CURRENT_RENTAL_POLICY.includedDays} extra days`}
             </p>
           )}
         </div>

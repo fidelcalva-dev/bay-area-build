@@ -1,3 +1,4 @@
+import { QUOTE_EXTRA_DAY_RATE } from '@/lib/pricing/rentalPolicy';
 // V3 Step 9 — Proposal Summary / Confirm
 import {
   CheckCircle, Shield, Clock, Loader2, RotateCcw, Zap, MapPin, Building, MessageSquare,
@@ -214,7 +215,7 @@ export function ConfirmStep({
         {/* Key Policies */}
         <div className="rounded-xl border border-border/60 bg-muted/20 p-4 space-y-2">
           <p className="text-[10px] font-bold text-muted-foreground uppercase tracking-wider mb-1">Key Policies</p>
-          <p className="text-[11px] text-muted-foreground">• Standard {rentalDays}-day rental. Extra days at $15/day.</p>
+          <p className="text-[11px] text-muted-foreground">• Standard {rentalDays}-day rental. Extra days at ${QUOTE_EXTRA_DAY_RATE}/day.</p>
           {!quote.isFlatFee && (
             <p className="text-[11px] text-muted-foreground">• Overage: $165/ton beyond included {quote.includedTons}T.</p>
           )}

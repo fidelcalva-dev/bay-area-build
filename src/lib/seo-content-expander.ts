@@ -1,3 +1,4 @@
+import { TERMS_EXTRA_DAY_RATE } from '@/lib/pricing/rentalPolicy';
 // SEO Content Expander — Auto-generates filler sections, FAQs, local signals, and internal links
 // Used by the SEO Repair tool and fallback rendering
 
@@ -37,7 +38,7 @@ export function generateSeoExpansion(cityName: string, countyName?: string): Exp
     },
     {
       heading: `How Dumpster Delivery Works in ${cityName}`,
-      body: `Dumpster rental in ${cityName} is commonly used for projects like home renovations, roofing, property cleanouts, and construction debris removal. Having a dumpster delivered directly to your property allows you to dispose of materials efficiently without multiple trips to the landfill. We offer same-day delivery for orders placed before noon, with flexible morning, midday, and afternoon windows. Your standard rental includes 7 days, with $35/day extensions available. We'll place the dumpster on your driveway or designated area and pick it up when you're done.`,
+      body: `Dumpster rental in ${cityName} is commonly used for projects like home renovations, roofing, property cleanouts, and construction debris removal. Having a dumpster delivered directly to your property allows you to dispose of materials efficiently without multiple trips to the landfill. We offer same-day delivery for orders placed before noon, with flexible morning, midday, and afternoon windows. Your standard rental includes 7 days, with $${TERMS_EXTRA_DAY_RATE}/day extensions available. We'll place the dumpster on your driveway or designated area and pick it up when you're done.`,
     },
     {
       heading: `Dumpster Permit Requirements in ${cityName}`,
@@ -65,7 +66,7 @@ export function generateFallbackFaqs(cityName: string, existingCount: number): E
     },
     {
       question: `How long can I keep the dumpster in ${cityName}?`,
-      answer: `Standard rental includes 7 days. If you need more time, extensions are available at $35 per day. Just call us to extend — we're flexible and understand projects don't always go as planned.`,
+      answer: `Standard rental includes 7 days. If you need more time, extensions are available at $${TERMS_EXTRA_DAY_RATE} per day. Just call us to extend — we're flexible and understand projects don't always go as planned.`,
     },
     {
       question: `Do I need a permit for a dumpster in ${cityName}?`,

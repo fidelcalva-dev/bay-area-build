@@ -1,3 +1,4 @@
+import { TERMS_EXTRA_DAY_RATE } from '@/lib/pricing/rentalPolicy';
 // New Market Template — Reusable structure for launching vendor-supported locations
 // Every new market must pass this template checklist before going live
 
@@ -145,7 +146,7 @@ export function createMarketTemplate(
         { question: `What dumpster sizes are available in ${city}?`, answer: 'We offer 5, 8, 10, 20, 30, 40, and 50 yard dumpsters for general debris. Heavy materials (soil, concrete) are available in 5, 8, and 10 yard sizes.' },
         { question: `How fast can I get a dumpster delivered in ${city}?`, answer: isPartner ? 'Most deliveries in the area are completed within 24–48 hours.' : 'Same-day and next-day delivery available for most orders.' },
         { question: 'What materials can I put in the dumpster?', answer: 'General construction debris, household junk, yard waste, concrete, soil, and roofing materials. Hazardous waste, tires, and appliances with refrigerant are not accepted.' },
-        { question: 'How long can I keep the dumpster?', answer: 'Standard rental includes 7 days. Extensions available at $35/day.' },
+        { question: 'How long can I keep the dumpster?', answer: `Standard rental includes 7 days. Extensions available at $${TERMS_EXTRA_DAY_RATE}/day.` },
         { question: `Do I need a permit for a dumpster in ${city}?`, answer: 'If placed on a public street, a permit may be required. We can help coordinate. Dumpsters on private property typically do not need a permit.' },
         { question: 'What happens if I go over the weight limit?', answer: 'Additional weight is charged at the posted overage rate per ton. We always communicate this upfront.' },
       ],

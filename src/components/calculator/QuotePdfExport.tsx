@@ -1,3 +1,4 @@
+import { TERMS_EXTRA_DAY_RATE } from '@/lib/pricing/rentalPolicy';
 // PDF Quote Export Button + Share Options for Master Calculator
 
 import { useState, useRef, useCallback } from 'react';
@@ -304,7 +305,7 @@ export function QuotePdfExport({
             <p style={{ fontWeight: '600', color: '#374151', marginBottom: '6px' }}>Terms & Conditions</p>
             <ul style={{ paddingLeft: '16px', margin: 0, lineHeight: '1.6' }}>
               <li>Overage rate: $165/ton beyond included weight</li>
-              <li>Extra rental days: $35/day beyond included period</li>
+              <li>Extra rental days: ${TERMS_EXTRA_DAY_RATE}/day beyond included period</li>
               {liveLoad?.enabled && (
                 <li>
                   Live Load includes 30 minutes on site. Additional time billed at $180/hr in 15-minute increments.

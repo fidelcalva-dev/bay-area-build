@@ -1,3 +1,4 @@
+import { TERMS_EXTRA_DAY_RATE } from '@/lib/pricing/rentalPolicy';
 // ══════════════════════════════════════════════════════════════
 // PRICING CONFIG — Single Source of Truth
 // ALL public prices, included tons, sizes, and policies live here.
@@ -88,7 +89,7 @@ export const POLICIES: PricingPolicies = {
   contaminationFee: 150,
   misdeclaredMaterialFee: 150,
   overweightCostPerTon: 165,
-  extraDayCost: 35,
+  extraDayCost: TERMS_EXTRA_DAY_RATE, // CAL 012: shared rental-day policy
   standardRentalDays: 7,
   sameDayDeliveryFee: 100,
   tripFee: 250,

@@ -1,3 +1,4 @@
+import { TERMS_EXTRA_DAY_RATE } from '@/lib/pricing/rentalPolicy';
 /**
  * Master Pricing Service — Unified pricing gateway
  * 
@@ -205,7 +206,7 @@ export async function getPriceRangeForZip(
         overweightFeePerTon: smartQuote.overweightFeePerTon,
         contaminationSurcharge: smartQuote.dumpSite.surchargeRules.contamination,
         includedDays: 7,
-        extraDayFee: 35,
+        extraDayFee: TERMS_EXTRA_DAY_RATE,
         dumpCostPerTon: smartQuote.dumpSite.dumpCostBasis,
         smartQuote,
         yardName: smartQuote.yard.yard.name,

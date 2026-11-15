@@ -1,3 +1,4 @@
+import { TERMS_EXTRA_DAY_RATE } from '@/lib/pricing/rentalPolicy';
 // Location-Based Pricing Manager
 // Manage dump fees, market rates, and heavy material pricing by market
 
@@ -179,7 +180,7 @@ export default function LocationPricingManager() {
                   {selectedMarketName} — BASE Tier Pricing
                 </CardTitle>
                 <CardDescription>
-                  Standard customer prices with $165/ton overage, $35/day overdue
+                  Standard customer prices with $165/ton overage, ${TERMS_EXTRA_DAY_RATE}/day overdue
                 </CardDescription>
               </CardHeader>
               <CardContent>

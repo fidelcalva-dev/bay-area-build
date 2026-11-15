@@ -1,3 +1,4 @@
+import { CURRENT_RENTAL_POLICY, extraDayChargeDollars } from '@/lib/pricing/rentalPolicy';
 // ============================================================
 // V3 QUOTE FLOW — Redesigned Self-Selling Quote System
 // Project → ZIP → Material → Size → Service → Contact → Price → Access → Confirm → Placement
@@ -382,7 +383,7 @@ export function V3QuoteFlow() {
         let low = Math.round(zipLookup.price);
         let high = low + 70;
         if (distanceCalc.distance?.priceAdjustment) { low += distanceCalc.distance.priceAdjustment; high += distanceCalc.distance.priceAdjustment; }
-        if (rentalDays > 7) { const extra = 15 * (rentalDays - 7); low += extra; high += extra; }
+        if (rentalDays > 7) { const extra = extraDayChargeDollars(rentalDays, CURRENT_RENTAL_POLICY, 'quote_calculator'); low += extra; high += extra; }
         const includedTons = isHeavy ? 0 : calculateIncludedTons(size, materialTypeForPricing);
         return { subtotal: low, subtotalHigh: high, includedTons, isValid: true, isFlatFee: isHeavy };
       }
@@ -391,7 +392,7 @@ export function V3QuoteFlow() {
       let low = masterPriceRange.low;
       let high = masterPriceRange.high;
       if (distanceCalc.distance?.priceAdjustment) { low += distanceCalc.distance.priceAdjustment; high += distanceCalc.distance.priceAdjustment; }
-      if (rentalDays > 7) { const extra = 15 * (rentalDays - 7); low += extra; high += extra; }
+      if (rentalDays > 7) { const extra = extraDayChargeDollars(rentalDays, CURRENT_RENTAL_POLICY, 'quote_calculator'); low += extra; high += extra; }
       return { subtotal: low, subtotalHigh: high, includedTons: masterPriceRange.includedTons, isValid: true, isFlatFee: masterPriceRange.isFlatFee };
     }
     // Legacy fallback
@@ -402,7 +403,7 @@ export function V3QuoteFlow() {
     let subtotal = Math.round(sizeData.basePrice * zoneResult.multiplier);
     if (isHeavy) subtotal += 200;
     if (distanceCalc.distance?.priceAdjustment) subtotal += distanceCalc.distance.priceAdjustment;
-    if (rentalDays > 7) subtotal += 15 * (rentalDays - 7);
+    if (rentalDays > 7) subtotal += extraDayChargeDollars(rentalDays, CURRENT_RENTAL_POLICY, 'quote_calculator');
     return { subtotal, subtotalHigh: subtotal + 70, includedTons, isValid: true, isFlatFee };
   }, [size, zip, zoneResult, DUMPSTER_SIZES, distanceCalc.distance, isHeavy, materialTypeForPricing, masterPriceRange, rentalDays]);
 

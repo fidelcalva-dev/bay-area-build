@@ -1,3 +1,4 @@
+import { TERMS_EXTRA_DAY_RATE } from '@/lib/pricing/rentalPolicy';
 // SEO Job Types — Content data for city + job-type pages
 // Each job type has unique copy blocks, recommended sizes, and FAQs
 
@@ -51,7 +52,7 @@ export const SEO_JOB_TYPES: SeoJobType[] = [
     whyDumpster: 'ADU projects span weeks or months, producing different types of debris at each phase. Having a reliable dumpster swap service means clean sites, happy neighbors, and no project delays.',
     faqs: [
       { question: 'How many dumpsters will I need for an ADU build?', answer: 'Most ADU projects need 2-4 dumpster loads over the build timeline. A 10-yard for foundation/concrete (flat-fee), then 20-30 yard swaps for framing, rough-in, and finish waste.' },
-      { question: 'Can I keep the dumpster for the entire ADU build?', answer: 'Standard rental is 7 days at $35/day extra after that. For multi-week projects, many contractors schedule a swap service — we pick up the full container and drop a fresh one.' },
+      { question: 'Can I keep the dumpster for the entire ADU build?', answer: `Standard rental is 7 days at $${TERMS_EXTRA_DAY_RATE}/day extra after that. For multi-week projects, many contractors schedule a swap service — we pick up the full container and drop a fresh one.` },
       { question: 'What permits do I need for an ADU in Oakland?', answer: 'Oakland has streamlined ADU permitting. The dumpster itself only needs a permit if street-placed. Your ADU project requires building permits from Oakland Planning & Building.' },
     ],
   },
@@ -66,7 +67,7 @@ export const SEO_JOB_TYPES: SeoJobType[] = [
     faqs: [
       { question: 'What size dumpster for a home remodel?', answer: 'A single room remodel (kitchen or bathroom) typically fits in a 10-20 yard dumpster. Multi-room or whole-house renovations usually need 20-30 yards.' },
       { question: 'Can drywall go in the dumpster?', answer: 'Yes. Drywall, sheetrock, and plaster are accepted in general debris dumpsters. No special handling required.' },
-      { question: 'How long does a remodel dumpster rental last?', answer: 'Standard rental is 7 days. Most homeowner remodels are done within that window. Extensions are $35/day if you need more time.' },
+      { question: 'How long does a remodel dumpster rental last?', answer: `Standard rental is 7 days. Most homeowner remodels are done within that window. Extensions are $${TERMS_EXTRA_DAY_RATE}/day if you need more time.` },
     ],
   },
   {

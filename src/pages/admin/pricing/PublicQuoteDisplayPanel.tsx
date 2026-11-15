@@ -1,3 +1,4 @@
+import { QUOTE_EXTRA_DAY_RATE } from '@/lib/pricing/rentalPolicy';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { Globe, CheckCircle2 } from 'lucide-react';
@@ -9,7 +10,7 @@ const CONFIG_ITEMS = [
   { label: 'Heavy groups shown', value: 'Clean No. 1, Clean No. 2, All Mixed', status: true },
   { label: 'Rental term options', value: '3, 7, 10, 14 days', status: true },
   { label: 'Add another dumpster enabled', value: 'Yes', status: true },
-  { label: 'Extra days shown publicly', value: 'Yes — $15/day', status: true },
+  { label: 'Extra days shown publicly', value: `Yes — $${QUOTE_EXTRA_DAY_RATE}/day`, status: true },
   { label: 'Customer-required dump site shown', value: 'Yes — with approval warning', status: true },
   { label: 'Notes/help behavior', value: 'Visible with helper copy', status: true },
   { label: 'Public pricing visibility', value: '"From $X" with quote CTA', status: true },

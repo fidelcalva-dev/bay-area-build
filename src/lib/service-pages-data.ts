@@ -1,3 +1,4 @@
+import { TERMS_EXTRA_DAY_RATE } from '@/lib/pricing/rentalPolicy';
 // Service Pages Data — Single source of truth for /services/:slug pages
 import type { FAQItem } from '@/components/seo/PageFAQ';
 
@@ -54,7 +55,7 @@ export const SERVICE_PAGES: ServicePageData[] = [
     sizeGuidance: 'Most active construction sites use 20–40 yard dumpsters. Multi-trade projects often need scheduled swaps. Call us to set up a rotation schedule.',
     deliveryNotes: [
       'Same-day delivery available for orders placed before noon',
-      'Standard 7-day rental period, extensions at $35/day',
+      `Standard 7-day rental period, extensions at $${TERMS_EXTRA_DAY_RATE}/day`,
       'Scheduled pickups and swap-outs for ongoing projects',
       'Morning, midday, and afternoon delivery windows',
     ],
@@ -85,7 +86,7 @@ export const SERVICE_PAGES: ServicePageData[] = [
       { question: 'What size dumpster do I need for a construction site?', answer: 'Most construction sites use 20–40 yard dumpsters. A 20-yard handles single-room renovations, while 30–40 yard containers work for full build-outs and demolition. We can schedule swaps for multi-phase projects.' },
       { question: 'Can I put concrete and dirt in a construction dumpster?', answer: 'Yes — but heavy materials like concrete, dirt, brick, and block require our heavy-material containers (5, 8, or 10 yard only) with flat-rate pricing. Mixing heavy materials into a general debris dumpster will result in reclassification charges.' },
       { question: 'Do you offer same-day delivery for construction projects?', answer: 'Yes. Orders placed before noon can receive same-day delivery. A $100 same-day surcharge applies. Standard orders are typically delivered next business day.' },
-      { question: 'How long can I keep the dumpster on site?', answer: 'Standard rental includes 7 days. Extensions are $35/day. For ongoing projects, we offer scheduled swap-outs so you always have an empty container ready.' },
+      { question: 'How long can I keep the dumpster on site?', answer: `Standard rental includes 7 days. Extensions are $${TERMS_EXTRA_DAY_RATE}/day. For ongoing projects, we offer scheduled swap-outs so you always have an empty container ready.` },
       { question: 'Do I need a permit to place a dumpster at my job site?', answer: 'If the dumpster is on private property, no permit is usually needed. Street or public right-of-way placement typically requires a city encroachment permit. Contact your local public works department or ask us for guidance.' },
     ],
     schemaServiceType: 'Construction Dumpster Rental',
@@ -195,7 +196,7 @@ export const SERVICE_PAGES: ServicePageData[] = [
       { question: 'What size dumpster do I need for a home cleanout?', answer: 'A 10-yard dumpster handles most single-room cleanouts (garage, bedroom, attic). For whole-house cleanouts or estate downsizing, a 20 or 30-yard is more practical.' },
       { question: 'Will a dumpster damage my driveway?', answer: 'We take precautions to protect your driveway surface. Our drivers are experienced with residential deliveries and can place boards under the container if needed.' },
       { question: 'Can I put a mattress in the dumpster?', answer: 'Yes — California requires a $50 recycling fee per mattress. Let us know at the time of booking so we can add it to your invoice.' },
-      { question: 'How long can I keep the dumpster?', answer: 'Standard rental is 7 days. If you need more time, extensions are $35/day. Most homeowners finish in 3–5 days.' },
+      { question: 'How long can I keep the dumpster?', answer: `Standard rental is 7 days. If you need more time, extensions are $${TERMS_EXTRA_DAY_RATE}/day. Most homeowners finish in 3–5 days.` },
       { question: 'What if I don\'t fill the whole dumpster?', answer: 'You still pay the base rental price, which includes delivery, pickup, and disposal up to the included tonnage. There\'s no penalty for not filling it completely.' },
     ],
     schemaServiceType: 'Residential Dumpster Rental',
@@ -330,7 +331,7 @@ export const SERVICE_PAGES: ServicePageData[] = [
     sizeGuidance: 'For a single-room cleanout, a 10-yard dumpster is sufficient. Whole-house cleanouts and estate jobs typically need 20–30 yards. You get 7 days to load at your own pace.',
     deliveryNotes: [
       'Load at your own pace — no hourly labor charges',
-      'Standard 7-day rental with $35/day extensions',
+      `Standard 7-day rental with $${TERMS_EXTRA_DAY_RATE}/day extensions`,
       'Same-day delivery available for urgent cleanups',
       'We call before delivery to confirm placement',
     ],

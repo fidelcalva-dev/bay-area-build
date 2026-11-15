@@ -1,3 +1,4 @@
+import { TERMS_EXTRA_DAY_RATE } from '@/lib/pricing/rentalPolicy';
 import { Link } from 'react-router-dom';
 import { Layout } from '@/components/layout/Layout';
 import { Button } from '@/components/ui/button';
@@ -192,7 +193,7 @@ export default function HowItWorks() {
                 },
                 {
                   q: 'What if I need it longer than 7 days?',
-                  a: 'No problem. Extra days are $35/day. Just let us know before your rental ends.',
+                  a: `No problem. Extra days are $${TERMS_EXTRA_DAY_RATE}/day. Just let us know before your rental ends.`,
                 },
               ].map((faq, index) => (
                 <div key={index} className="p-4 bg-muted/50 rounded-xl">
