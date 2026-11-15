@@ -37,3 +37,10 @@
 - [ ] Llenar costos y servicios reales — espera costos confirmados de camión, vertedero, puentes, gastos generales y margen objetivo de Fidel.
 - [ ] Proponer precio por zona y comparar márgenes — después de lo anterior; zonas siguen provisionales.
 - [ ] Decidir "entrega incluida" frente al recargo por distancia — falta saber cómo se armó la lista META 2026.
+
+## CAL 012 — Días adicionales $50 (encargo 15-nov-2026, Fidel)
+- [x] Configuración única con versión y fecha de vigencia; cotizador, ventas, contratos y textos conectados (sin activar).
+- [x] Pruebas 7/8/10/14 días y conservación de condiciones existentes.
+- [x] Documentar conteo de días, retrasos de Calsan y decisiones (docs/CAL_012_RENTAL_DAYS.md).
+- [ ] Activar — espera decisiones de Fidel (§5: conteo, retrasos, cobro automático, fecha de vigencia, material pesado).
+- [ ] Cambios del backend preparados (chat público, PDF interno, agente, cobro por retraso) — se aplican al activar.
