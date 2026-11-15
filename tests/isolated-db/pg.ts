@@ -6,9 +6,10 @@ export type Role = 'anon' | 'authenticated' | 'service_role' | 'postgres';
 
 export function psql(sql: string, opts: { role?: Role; sub?: string | null; db?: string } = {}) {
   const role = opts.role ?? 'postgres';
+  sql = sql.trim().endsWith(';') ? sql : sql + ';';
   const claims = opts.sub ? JSON.stringify({ sub: opts.sub, role }) : '';
   const wrapped = role === 'postgres' ? sql : `BEGIN;
-SELECT set_config('request.jwt.claims', '${claims}', true);
+SET LOCAL "request.jwt.claims" TO '${claims}';
 SET LOCAL ROLE ${role};
 ${sql}
 COMMIT;`;

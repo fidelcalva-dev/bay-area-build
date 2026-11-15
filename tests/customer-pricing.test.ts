@@ -66,7 +66,7 @@ describe('new-customer promotions do not stack with special rates', () => {
 describe('server rejects manipulated prices', () => {
   const r = quotePrice(ctx({}), req);
   test('1 cent less is rejected', () => expect(verifySubmittedTotal(r, 59999)).toEqual({ ok: false, reason: 'price_mismatch', server_total_cents: 60000 }));
-  test('string or decimal totals are rejected', () => {
+  test('a string total or a dollar amount instead of cents is rejected', () => {
     expect(verifySubmittedTotal(r, '60000').ok).toBe(false);
     expect(verifySubmittedTotal(r, 600.0).ok).toBe(false);
   });

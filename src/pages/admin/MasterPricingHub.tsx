@@ -54,6 +54,7 @@ const SizeCatalogPanel = lazy(() => import('@/pages/admin/pricing/SizeCatalogPan
 const WasteMaterialCatalogPanel = lazy(() => import('@/pages/admin/pricing/WasteMaterialCatalogPanel'));
 const WasteProfilesPanel = lazy(() => import('@/pages/admin/pricing/WasteProfilesPanel'));
 const RentalTermsPanel = lazy(() => import('@/pages/admin/pricing/RentalTermsPanel'));
+const CustomerCategoryCatalogPanel = lazy(() => import('@/pages/admin/pricing/CustomerCategoryCatalogPanel'));
 const CustomerDumpSitePanel = lazy(() => import('@/pages/admin/pricing/CustomerDumpSitePanel'));
 const PublicQuoteDisplayPanel = lazy(() => import('@/pages/admin/pricing/PublicQuoteDisplayPanel'));
 const CrmCalculatorRulesPanel = lazy(() => import('@/pages/admin/pricing/CrmCalculatorRulesPanel'));
@@ -98,6 +99,7 @@ const TABS: TabDef[] = [
   // ── Fees & Tiers ──
   { value: 'rush', label: 'Rush Delivery', icon: Zap, group: 'Fees', description: 'Same-day, next-day, and priority fees' },
   { value: 'contractor', label: 'Contractor Tiers', icon: Users, group: 'Fees', description: 'Tier discounts and commercial rules' },
+  { value: 'customer-catalog', label: 'Customer Categories', icon: Users, group: 'Fees', description: 'Prepared catalog by customer category (not active)' },
   { value: 'extras', label: 'Extras Catalog', icon: Plus, group: 'Fees', description: 'Add-on fees, driver-selectable items' },
   // ── Rules & Overrides ──
   { value: 'mixed-rules', label: 'Mixed / Overage', icon: FileText, group: 'Rules', description: 'Mixed material rules, overage rates, included tons' },
@@ -247,6 +249,7 @@ export default function MasterPricingHub() {
               {activeTab === 'materials' && <MaterialRulesDashboard />}
               {activeTab === 'policies' && <EditablePoliciesPanel />}
               {activeTab === 'rental-terms' && <RentalTermsPanel />}
+              {activeTab === 'customer-catalog' && <CustomerCategoryCatalogPanel />}
               {activeTab === 'zones' && <ZoneSurchargesConfig />}
               {activeTab === 'tolls' && <TollSurchargesManager />}
               {activeTab === 'zips' && <ZipHealthDashboard />}

@@ -64,8 +64,9 @@ export async function priceForCaller(
 
   if (body && 'submitted_total_cents' in body) {
     const v = verifySubmittedTotal(result, body.submitted_total_cents);
-    if (!v.ok) {
-      return { status: v.reason === 'price_mismatch' ? 409 : 422, body: { error: v.reason, server_total_cents: v.server_total_cents, result, ignored_fields: ignored } };
+    if ('reason' in v) {
+      const failed = v as { reason: string; server_total_cents: number | null };
+      return { status: failed.reason === 'price_mismatch' ? 409 : 422, body: { error: failed.reason, server_total_cents: failed.server_total_cents, result, ignored_fields: ignored } };
     }
   }
   const status = result.status === 'invalid' ? 400 : 200;

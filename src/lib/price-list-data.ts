@@ -140,6 +140,16 @@ function buildZipMap(): Record<string, ZipPriceRow> {
 
 const ZIP_PRICES = buildZipMap();
 
+// CAL 013 — reference only: which price-list group a ZIP belongs to (no price change).
+const GROUP_CODES = new Map<ZipPriceRow, string>([
+  [GA, 'GA'], [GB, 'GB'], [GBb, 'GBb'], [GC, 'GC'], [GD, 'GD'], [GE, 'GE'], [GF, 'GF'], [GG, 'GG'],
+  [GH, 'GH'], [GI, 'GI'], [GJ, 'GJ'], [G_94662, 'ZIP-94662'], [G_94557, 'ZIP-94557'], [G_95056, 'ZIP-95056'],
+]);
+export function getZipGroupCode(zip: string): string | null {
+  const row = ZIP_PRICES[zip];
+  return row ? GROUP_CODES.get(row) ?? null : null;
+}
+
 // Column indices for ZIP lookup (13 columns)
 // [0]5GD [1]8Cln [2]8Mix [3]8GD [4]10Cln [5]10Mix [6]10GD [7]15GD [8]20GD [9]25GD [10]30GD [11]40GD [12]50GD
 

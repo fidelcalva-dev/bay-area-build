@@ -44,3 +44,12 @@
 - [x] Documentar conteo de días, retrasos de Calsan y decisiones (docs/CAL_012_RENTAL_DAYS.md).
 - [ ] Activar — espera decisiones de Fidel (§5: conteo, retrasos, cobro automático, fecha de vigencia, material pesado).
 - [ ] Cambios del backend preparados (chat público, PDF interno, agente, cobro por retraso) — se aplican al activar.
+
+## CAL 013 — Catálogo de precios por categoría (encargo 15-nov-2026, Fidel)
+- [x] Revisar tablas, permisos y acceso de clientes existentes.
+- [x] Estructura del catálogo, categorías, acuerdos, promociones y registro (preparada, sin aplicar).
+- [x] Cálculo único en servidor y herramienta de consulta del agente (preparados, sin desplegar).
+- [x] Pruebas aisladas: 26/26 cálculo, 22/22 permisos y servidor en base local.
+- [x] Vista previa en Admin → Pricing → Customer Categories y matriz de 728 tarifas pendientes.
+- [ ] Aprobar importes y decisiones (docs/CAL_013_PRICE_CATALOG.md §5) — espera a Fidel.
+- [ ] Activar en backend y publicar — espera autorización.
