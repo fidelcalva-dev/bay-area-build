@@ -50,6 +50,13 @@
       "when": 1794239493672,
       "tag": "0006_cal011_outbound_quotes_office_staff",
       "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "7",
+      "when": 1796072431246,
+      "tag": "0007_tighten_public_insert_and_read_policies",
+      "breakpoints": true
     }
   ]
 }
